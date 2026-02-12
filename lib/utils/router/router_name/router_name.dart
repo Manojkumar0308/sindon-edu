@@ -1,0 +1,34 @@
+class RoutesName {
+  static const String home = '/home';
+  static const String auth = '/auth';
+  static const String signUp = '/signup';
+  static const String login = '/login';
+  static const String otp = '/otp';
+  static const String admsnForm = '/admsn-form';
+  static const String dashboard = '/dashboard';
+  static const String notifications = '/notifications';
+  static const String feeReminder = '/fee-reminder';
+  static const String circulars = '/circulars';
+  static const String attendance = '/attendance';
+  static const String syllabus = '/syllabus';
+  static const String aboutUs = '/about-us';
+  static const String gallery = '/gallery';
+  static const String profile = '/profile';
+  static const String editProfile = '/edit-profile';
+  static const String scholarshipView = '/scholarship-view';
+  static const String scholarshipForm = '/scholarship-form';
+  static const String feeDetail = '/fee-detail';
+  static const String circularDetail = '/circular-detail';
+  static const String paymentDetail = '/payment-detail';
+  static const String paymentHistory = '/payment-history';
+  static const String transactionHistory = '/transaction-history';
+  static const String cameraView = '/camera-view';
+  static const String syllabusDetail = '/syllabus-detail';
+  static const String imagepreView = '/image-view';
+  static const String galleryGridView = '/gallery-grid-view';
+  static const String homeWorkView = '/home-work-view';
+  static const String homeWorkDetail = '/homework_detail';
+  static const String liveClass = '/live-classes';
+  static const String referSchool = '/refer-school';
+  static const String support = '/support';
+}

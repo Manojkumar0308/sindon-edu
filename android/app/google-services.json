@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1008072861863",
+    "project_id": "sindon-edu-app",
+    "storage_bucket": "sindon-edu-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008072861863:android:2e30ca7268fedb4bf19382",
+        "android_client_info": {
+          "package_name": "com.sindondts.in"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0-gkFeTdGXf6YU2kSkLSBrzH6C6BIWu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
